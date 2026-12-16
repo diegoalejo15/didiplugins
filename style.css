@@ -190,6 +190,30 @@ body {
   margin-bottom: 20px;
 }
 
+.plugin-video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: #000;
+  transition: border-color var(--transition);
+}
+
+.plugin-video:hover {
+  border-color: var(--border-hover);
+}
+
+.plugin-video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 .plugin-features {
   list-style: none;
   margin-bottom: 24px;
